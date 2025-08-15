@@ -1,0 +1,132 @@
+# PlatformIO 관련 파일들
+.pio/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+# 빌드 출력 파일
+*.bin
+*.elf
+*.hex
+*.map
+
+# 컴파일 임시 파일
+*.o
+*.obj
+*.d
+*.dep
+
+# 환경 설정 파일 (개인 정보 포함 가능)
+.env
+config_private.h
+secrets.h
+
+# IDE 관련 파일
+.vscode/settings.json
+.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+*~
+
+# 운영체제 관련 파일
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# 로그 파일
+*.log
+logs/
+
+# 임시 파일
+*.tmp
+*.temp
+temp/
+tmp/
+
+# 백업 파일
+*.bak
+*.backup
+*.old
+
+# 압축 파일
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# 테스트 관련
+test_results/
+coverage/
+
+# 문서 생성 파일
+docs/_build/
+docs/html/
+docs/latex/
+
+# Python 관련 (PlatformIO가 Python 사용)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node.js 관련 (웹 관련 도구 사용시)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ESP32 관련 특수 파일
+sdkconfig
+sdkconfig.old
+build/
+bootloader/
+components/
+main/
+
+# 시리얼 모니터 로그
+serial_output.txt
+monitor.log
+
+# 기타 개발 도구
+.cache/
+.pytest_cache/
+.coverage
+.nyc_output
+.sass-cache/

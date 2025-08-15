@@ -1,0 +1,57 @@
+한국 주식/ETF Yahoo Finance API URL 예시들
+
+=== 주요 한국 종목들 ===
+
+1. KODEX 200 (현재 사용중):
+   - 종목코드: 069500.KS
+   - URL: https://query1.finance.yahoo.com/v8/finance/chart/069500.KS
+
+2. 삼성전자:
+   - 종목코드: 005930.KS
+   - URL: https://query1.finance.yahoo.com/v8/finance/chart/005930.KS
+
+3. SK하이닉스:
+   - 종목코드: 000660.KS
+   - URL: https://query1.finance.yahoo.com/v8/finance/chart/000660.KS
+
+4. NAVER:
+   - 종목코드: 035420.KS
+   - URL: https://query1.finance.yahoo.com/v8/finance/chart/035420.KS
+
+5. 카카오:
+   - 종목코드: 035720.KS
+   - URL: https://query1.finance.yahoo.com/v8/finance/chart/035720.KS
+
+6. 셀트리온 (코스닥):
+   - 종목코드: 068270.KQ
+   - URL: https://query1.finance.yahoo.com/v8/finance/chart/068270.KQ
+
+=== URL 구조 설명 ===
+
+기본 패턴: https://query1.finance.yahoo.com/v8/finance/chart/{종목코드}.{거래소코드}
+
+거래소 코드:
+- .KS = 한국거래소 (코스피)
+- .KQ = 코스닥
+- (없음) = 미국 (NASDAQ, NYSE 등)
+- .T = 도쿄증권거래소
+- .L = 런던증권거래소
+
+=== 종목코드 찾는 방법 ===
+
+1. Yahoo Finance 웹사이트에서 검색
+2. 한국투자증권, 키움증권 등에서 종목코드 확인 후 .KS 추가
+3. 네이버 금융에서 종목코드 확인 후 .KS 추가
+4. 금융감독원 전자공시시스템(DART)에서 확인
+
+=== API 파라미터 옵션 ===
+
+기본: /v8/finance/chart/069500.KS
+
+추가 파라미터:
+- ?period1=시작시간&period2=끝시간 (UNIX timestamp)
+- ?interval=1d (1일, 1wk, 1mo 등)
+- ?events=div,split (배당, 분할 정보 포함)
+
+예시:
+https://query1.finance.yahoo.com/v8/finance/chart/069500.KS?interval=1d&period1=1640995200&period2=1672531200
